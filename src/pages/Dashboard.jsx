@@ -4,6 +4,9 @@ const items = [
   { href: '/artigos', icon: '📄', title: 'Artigos', description: 'Gerenciar publicações' },
   { href: '/autores', icon: '👥', title: 'Autores', description: 'Banco de pesquisadores' },
   { href: '/palavras-chave', icon: '🎯', title: 'Palavras-chave', description: 'Ranking e tendências' },
+  { href: '/coautoria', icon: '🕸️', title: 'Coautoria', description: 'Mapa de colaboração entre autores' },
+  { href: '/analytics', icon: '📊', title: 'Analytics', description: 'Visão bibliométrica avançada' },
+  { href: '/perfil-colecao', icon: '📌', title: 'Perfil da Coleção', description: 'Mapa de acesso aberto e idiomas', },
   { href: '/importar', icon: '☁️', title: 'Importar Dados', description: 'Carga via CSV do Scopus', primary: true }
 ];
 
